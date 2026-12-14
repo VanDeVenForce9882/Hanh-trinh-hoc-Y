@@ -1,0 +1,34 @@
+views:
+  - type: table
+    name: Chế độ xem
+    filters:
+      and:
+        - file.folder.startsWith("Hành trình học Y/02_Areas")
+    order:
+      - file.name
+      - Môn học
+      - Hệ cơ quan
+      - Tầng kiến thức
+      - Dạng bài
+      - publish
+    sort:
+      - property: Môn học
+        direction: DESC
+  - type: table
+    name: Theo hệ cơ quan
+    filters:
+      and:
+        - file.folder.startsWith("Hành trình học Y/02_Areas")
+    groupBy:
+      property: Hệ cơ quan
+      direction: ASC
+    order:
+      - file.name
+      - Môn học
+      - Hệ cơ quan
+      - Tầng kiến thức
+      - Dạng bài
+      - publish
+    sort:
+      - property: Môn học
+        direction: DESC
