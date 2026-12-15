@@ -39,10 +39,14 @@ const records = files
     const raw = fs.readFileSync(filePath, "utf8");
     const fm = parseFrontmatter(raw);
     const name = path.basename(filePath, ".md");
-    const relLink = filePath.replace(/^content[\\/]/, "").replace(/\.md$/, "").replace(/\\/g, "/");
+    const relPath = filePath
+      .replace(/^content[\\/]/, "")
+      .replace(/\.md$/, "")
+      .replace(/\\/g, "/");
+    const encodedUrl = encodeURI(relPath);
     return {
       name,
-      link: `[[${relLink}|${name}]]`,
+      link: `[${name}](${encodedUrl})`,
       monHoc: fm["Môn học"] || "Chưa phân loại",
       heCoQuan: fm["Hệ cơ quan"] || "Đại cương",
       tangKienThuc: fm["Tầng kiến thức"] || "-",
@@ -52,10 +56,8 @@ const records = files
   })
   .filter((r) => r.publish);
 
-// Sắp xếp theo Môn học giảm dần (khớp với sort DESC trong .base)
 records.sort((a, b) => b.monHoc.localeCompare(a.monHoc, "vi") || a.name.localeCompare(b.name, "vi"));
 
-// 1. Bảng chế độ xem tổng hợp
 let mdOutput = `---
 title: Hành trình học Y
 publish: true
@@ -75,7 +77,6 @@ for (const r of records) {
   mdOutput += `| ${r.link} | ${r.monHoc} | ${r.heCoQuan} | ${r.tangKienThuc} | ${r.dangBai} |\n`;
 }
 
-// 2. Bảng gom nhóm theo Hệ cơ quan (khớp với view "Theo hệ cơ quan" trong .base)
 mdOutput += `\n## 2. Phân loại theo Hệ cơ quan\n`;
 
 const byOrgan = {};
