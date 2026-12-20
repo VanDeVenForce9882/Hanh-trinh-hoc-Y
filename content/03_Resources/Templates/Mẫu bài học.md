@@ -12,6 +12,4 @@ publish: true
 
 ## 2. Nội dung chi tiết & Phân loại
 
-## 3. Hình ảnh / Sơ đồ / Bảng so sánh
-
-## 4. Điểm nhấn lâm sàng / Ghi nhớ nhanh
+## 3. Nguồn

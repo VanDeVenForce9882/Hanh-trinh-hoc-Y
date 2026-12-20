@@ -1,9 +1,6 @@
 views:
   - type: table
     name: Chế độ xem
-    filters:
-      and:
-        - file.folder.startsWith("Hành trình học Y/02_Areas")
     order:
       - file.name
       - Môn học
