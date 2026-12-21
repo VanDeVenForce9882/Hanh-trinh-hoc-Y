@@ -121,6 +121,10 @@ flowchart TB
 	- **Hít vào đủ sâu**: Vòm hoành ngang mức cung trước xương sườn thứ 6, hoặc thấy được 8 – 9 cung sau xương sườn.
 	- **Tư thế/bộc lộ**: Hai xương bả vai tách ra khỏi trường phổi.
 - **Trên phim nghiêng**: Cũng đánh giá như phổi thẳng nhưng thêm:
-	- 
+	- Các cung sau của xương sườn phải chồng lên nhau
+	- **Hít vào đủ sâu**: Vòm hoành ở phía trước phải nằm ngang cung trước của xương sườn thứ 6, các cùng đồ sườn hoành sau phải thật rõ.
+	- Phân tích xương, hai vòm hoành phải rõ nét và đều, bên phải được theo dõi từ sau ra trước, bên trái không rõ ở $\frac{1}{3}$ trước (đoạn nối tiếp bóng tim).
+	- Đánh giá hình dạng túi hơi dạ dày và bóng tim, nhận định những mạch máu lớn ở đáy, đặc biệt là quai động mạch chủ, các động mạch phổi.
+	- Phân tích nhu mô phổi, khoảng sáng sau ức, khoảng sáng sau tim và đáy phổi, nhận định các rãnh liên thuỳ (sự khác nhau của những rãnh liên thuỳ lớn phải và trái được nhận định dựa vào chỗ nối tiếp với vòm hoành tương ứng từng bên)
 ## 3. Nguồn dữ liệu
 - [[Hành trình học Y/03_Resources/Nguồn dữ liệu|Nguồn dữ liệu]]
