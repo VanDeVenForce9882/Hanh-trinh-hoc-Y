@@ -225,6 +225,7 @@ flowchart TB
     </tr>
   </tbody>
 </table>
+
 ### 2.6. Các hình quá sáng bất thường trên phim X quang ngực
 
 | **Vị trí**      | **Bệnh lý / Tình trạng**                      | **Đặc điểm hình ảnh X-quang**                                                                                                                                                                                                                                                                                           | **Lưu ý / Phương pháp phối hợp**                                                                                                                                                                                                                                                                |
