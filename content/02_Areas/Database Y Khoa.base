@@ -1,6 +1,9 @@
 views:
   - type: table
     name: Chế độ xem
+    filters:
+      and:
+        - '!file.folder.contains("copilot")'
     order:
       - file.name
       - Môn học

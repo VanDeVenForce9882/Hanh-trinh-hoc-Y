@@ -12,3 +12,6 @@ replit.nix
 .quartz/
 quartz/cli/tui/dist/
 .turbo/
+content/copilot/
+content/03_Resources/Slides/
+**/*.pdf

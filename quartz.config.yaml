@@ -9,9 +9,11 @@ configuration:
   locale: en-US
   baseUrl: vandevenforce9882.github.io/Hanh-trinh-hoc-Y
   ignorePatterns:
-    - private
-    - templates
-    - .obsidian
+  - private
+  - templates
+  - .obsidian
+  - Slides
+  - "**/*.pdf"
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
